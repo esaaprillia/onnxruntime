@@ -494,7 +494,7 @@ onnxruntime_fetchcontent_declare(
 onnxruntime_fetchcontent_makeavailable(flatbuffers)
 if(NOT flatbuffers_FOUND)
   if(NOT TARGET flatbuffers::flatbuffers)
-    add_library(flatbuffers::flatbuffers ALIAS flatbuffers)
+    add_library(flatbuffers::flatbuffers ALIAS flatbuffers::flatbuffers_shared)
   endif()
   if(TARGET flatc AND NOT TARGET flatbuffers::flatc)
     add_executable(flatbuffers::flatc ALIAS flatc)
